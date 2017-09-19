@@ -7,29 +7,29 @@ DAL: Entity Framework
 JS library or frameworks: Jquery or Angular 2-4…
 ## Functions
 Person list (grid) with filter and paging
-Create
-Edit
-Delete with ajax request
+1. Create
+2. Edit
+3. Delete with ajax request
 Validations
-First name required
-Last name required
-Personal number (digits only, length 11)
-Personal number duplicate validation
-Birth date (date validation)
-Gender (Combobox: Male, Female)
+1. First name required
+2. Last name required
+3. Personal number (digits only, length 11)
+4. Personal number duplicate validation
+5. Birth date (date validation)
+6. Gender (Combobox: Male, Female)
 Salary (decimal validation and greater or equals 0)
 ## Database
-Table name: Person.T_Person
-Table structure
-Id (int identity)
-FirstName (nvarchar(25))
-LastName (nvarchar(50))
-PersonalNumber (nvarchar(11))
-Birthdate (date)
-Gender (enum)
-Salary (money)
+1. Table name: Person.T_Person
+2. Table structure
+3. Id (int identity)
+4. FirstName (nvarchar(25))
+5/ LastName (nvarchar(50))
+6. PersonalNumber (nvarchar(11))
+7. Birthdate (date)
+8. Gender (enum)
+9. Salary (money)
 ## Customization
-Primary color to #1a2358;
-Danger color to #d91c5c
-Page title font size 26px color #d91c5c
-Left sidebar width 25%
+1. Primary color to #1a2358;
+2. Danger color to #d91c5c
+3. Page title font size 26px color #d91c5c
+4. Left sidebar width 25%
