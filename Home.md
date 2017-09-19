@@ -1,10 +1,10 @@
 # Person management web application
 ## System requirement:
-Database: Microsoft SQL Server
-Technology: ASP.NET MVC
-Front end: Bootstrap or Angular materials
-DAL: Entity Framework
-JS library or frameworks: Jquery or Angular 2-4…
+1. Database: Microsoft SQL Server
+2. Technology: ASP.NET MVC
+3. Front end: Bootstrap or Angular materials
+4. DAL: Entity Framework
+5. JS library or frameworks: Jquery or Angular 2-4…
 ## Functions
 Person list (grid) with filter and paging
 1. Create
