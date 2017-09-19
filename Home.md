@@ -1,15 +1,18 @@
 # Person management web application
+
 ## System requirement:
 1. Database: Microsoft SQL Server
 2. Technology: ASP.NET MVC
 3. Front end: Bootstrap or Angular materials
 4. DAL: Entity Framework
 5. JS library or frameworks: Jquery or Angular 2-4…
+
 ## Functions
 Person list (grid) with filter and paging
 1. Create
 2. Edit
 3. Delete with ajax request
+
 Validations
 1. First name required
 2. Last name required
@@ -17,7 +20,8 @@ Validations
 4. Personal number duplicate validation
 5. Birth date (date validation)
 6. Gender (Combobox: Male, Female)
-Salary (decimal validation and greater or equals 0)
+7. Salary (decimal validation and greater or equals 0)
+
 ## Database
 1. Table name: Person.T_Person
 2. Table structure
