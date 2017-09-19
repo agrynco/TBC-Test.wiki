@@ -27,11 +27,12 @@ Validations
 2. Table structure
 3. Id (int identity)
 4. FirstName (nvarchar(25))
-5/ LastName (nvarchar(50))
+5. LastName (nvarchar(50))
 6. PersonalNumber (nvarchar(11))
 7. Birthdate (date)
 8. Gender (enum)
 9. Salary (money)
+
 ## Customization
 1. Primary color to #1a2358;
 2. Danger color to #d91c5c
