@@ -1,4 +1,4 @@
-# [Person management web application](http://tbc-test.agrynco.com.ua:8085)
+# [Person management web application](http://tbc-test.grynco.com.ua:8085)
 
 ## System requirement:
 1. Database: Microsoft SQL Server
