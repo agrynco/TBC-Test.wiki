@@ -1,5 +1,7 @@
 # [Person management web application](http://tbc-test.grynco.com.ua:8085)
 # [Web API](http://tbc-test.grynco.com.ua:8085/api/swagger)
+It is possible that the website and web API are not reachable because the host computer is switched off.
+
 
 ## System requirement:
 1. Database: Microsoft SQL Server
